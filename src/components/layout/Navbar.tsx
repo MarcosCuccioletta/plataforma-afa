@@ -51,10 +51,10 @@ export default function Navbar() {
           </div>
           <div className="hidden sm:flex flex-col">
             <span className="font-bold text-apple-gray-800 dark:text-white text-base tracking-tight leading-none">
-              AFA Scout
+              AFA - Asociación del Fútbol Argentino
             </span>
             <span className="text-xs text-apple-gray-400 dark:text-apple-gray-500 leading-none mt-0.5">
-              Plataforma de Scouting AFA
+              Plataforma de Scouting
             </span>
           </div>
         </div>
